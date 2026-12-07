@@ -9,8 +9,6 @@ public class EconomyManager : MonoBehaviour
     [SerializeField] private int startingMoney = 100;
 
     public int Money { get; private set; }
-
-    // ★ NEW: Snapshot of money before the battle starts
     public int StartOfBattleMoney { get; private set; }
 
     public int LastBattleKillGold { get; private set; }
@@ -102,7 +100,6 @@ public class EconomyManager : MonoBehaviour
 
     public void ResetBattleTrackers()
     {
-        // ★ Take a snapshot of money when the battle starts
         StartOfBattleMoney = Money;
         LastBattleKillGold = 0;
         LastBattleAbilityGold = 0;

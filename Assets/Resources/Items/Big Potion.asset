@@ -17,7 +17,7 @@ MonoBehaviour:
   icon: {fileID: 0}
   itemPrefab: {fileID: 0}
   description: heals a good chunk of hp
-  rarity: 0
+  rarity: 1
   baseCost: 50
   sellValue: 25
   effectType: 1

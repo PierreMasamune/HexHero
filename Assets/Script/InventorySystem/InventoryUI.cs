@@ -19,9 +19,14 @@ public class InventoryUI : MonoBehaviour
     private void Start()
     {
         if (ItemManager.Instance != null)
+        {
             ItemManager.Instance.OnInventoryChanged += RefreshUI;
 
+            RefreshUI(); // Initial refresh to show current items
+        }
+
         inventoryPanel.SetActive(false);
+
     }
 
     private void OnDestroy()

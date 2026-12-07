@@ -24,10 +24,11 @@ public class ShopUI : MonoBehaviour
     [Tooltip("Drag your Battle Canvas (or the HUD panel) here so it hides while shopping.")]
     [SerializeField] private GameObject battleHUD;
 
-    public event Action OnShopClosed; // ★ NEW: Fires when the player closes the shop
+    public event Action OnShopClosed; // ★ Fires when the player closes the shop
 
     private ShopController shop;
     private bool isOpen = false;
+    private bool battleHUDWasActive = false; // ★ NEW: was the HUD visible before we hid it?
 
     private void Start()
     {
@@ -65,7 +66,9 @@ public class ShopUI : MonoBehaviour
         isOpen = true;
         shopPanel.SetActive(true);
 
+        battleHUDWasActive = battleHUD != null && battleHUD.activeSelf;
         if (battleHUD != null) battleHUD.SetActive(false);
+
         if (titleLabel != null) titleLabel.text = "Merchant";
 
         shopPanel.transform.SetAsLastSibling(); // Render on top
@@ -79,9 +82,11 @@ public class ShopUI : MonoBehaviour
         isOpen = false;
         shopPanel.SetActive(false);
 
-        if (battleHUD != null) battleHUD.SetActive(true);
+        if (battleHUD != null && battleHUDWasActive)
+            battleHUD.SetActive(true);
+        battleHUDWasActive = false;
 
-        OnShopClosed?.Invoke(); // ★ Tell the node controller we are done
+        OnShopClosed?.Invoke(); // Tell the node controller we are done
     }
 
     private void HandleMoneyChanged(int newBalance)

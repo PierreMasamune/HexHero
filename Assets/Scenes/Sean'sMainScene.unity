@@ -647203,6 +647203,9 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 06c6593d8db93c94a9b84f35f41b4770, type: 2}
   - {fileID: 11400000, guid: b68ab09fe3e79074a8fe0d4ccdad9ae3, type: 2}
   - {fileID: 11400000, guid: 868f57c32704c1c47a186039a6699795, type: 2}
+  - {fileID: 11400000, guid: 430b62d573ecfcc47b295b00c8ee557a, type: 2}
+  - {fileID: 11400000, guid: 4e869433edf144643bb94d17e4886635, type: 2}
+  - {fileID: 11400000, guid: e77b07c550f9c5c4f8137bbba1484927, type: 2}
   verboseLogging: 1
 --- !u!1 &668791431
 GameObject:
@@ -919673,7 +919676,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &948374241
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1049884,7 +1049887,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 3dac706a2d8833141bbd9908dce2da2f, type: 2}
   - {fileID: 11400000, guid: 0002adc54bec5404c9eacfaa49a1a791, type: 2}
   startWithItems:
-  - itemId: big_pot
+  - itemId: free_win
     count: 2
 --- !u!1 &1082313298
 GameObject:

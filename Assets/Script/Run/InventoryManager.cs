@@ -1,6 +1,8 @@
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class InventoryManager : MonoBehaviour
 {
@@ -46,10 +48,24 @@ public class InventoryManager : MonoBehaviour
 
     private void Start()
     {
+        Debug.Log($"[Inv] Start on {name}. startWithItems.Count={startWithItems.Count}");
+
         foreach (var entry in startWithItems)
         {
             if (!string.IsNullOrEmpty(entry.itemId) && entry.count > 0)
-                AddItem(entry.itemId, entry.count);
+            {
+                if (ItemManager.Instance != null)
+                {
+                    ItemManager.Instance.Add(entry.itemId, entry.count);
+                    Debug.Log($"[Inv] Granted {entry.count}x {entry.itemId} via ItemManager");
+                }
+                else
+                {
+                    Debug.LogError("[Inv] Cannot grant starting items: ItemManager.Instance is null!");
+                }
+            }
+            else
+                Debug.LogWarning($"[Inv] SKIPPED id='{entry.itemId}' count={entry.count}");
         }
 
         // Populate debug army if it's a brand new run
@@ -60,6 +76,9 @@ public class InventoryManager : MonoBehaviour
                 if (unitDef != null) TryAddUnit(unitDef, out _);
             }
         }
+        Debug.Log($"[Inv] START on '{name}' id={GetInstanceID()} | " +
+          $"startWithItems.Count={startWithItems.Count} | " +
+          $"dict now: {string.Join(", ", items.Select(kv => $"{kv.Key}x{kv.Value}"))}");
     }
 
     // ============================================================
@@ -133,6 +152,8 @@ public class InventoryManager : MonoBehaviour
         items.TryGetValue(itemId, out int cur);
         items[itemId] = cur + count;
         OnItemsChanged?.Invoke();
+        Debug.Log($"[Inv] AddItem('{itemId}', {count}) on id={GetInstanceID()} " +
+          $"-> now {items[itemId]}");
     }
 
     public bool RemoveItem(string itemId, int count = 1)
@@ -160,4 +181,25 @@ public class InventoryManager : MonoBehaviour
         }
         OnUnitsChanged?.Invoke();
     }
+
+    [ContextMenu("DEBUG: Grant 3 Potions + 3 Fireballs")]
+    private void DebugGrantItems()
+    {
+        if (ItemManager.Instance != null)
+        {
+            ItemManager.Instance.Add("small_pot", 3);
+            ItemManager.Instance.Add("fireball", 3);
+        }
+    }
+    private void Update()
+    {
+        // F9 = free test items during play
+        if (Keyboard.current != null && Keyboard.current.f9Key.wasPressedThisFrame)
+        {
+            DebugGrantItems();
+            Debug.Log($"[Inv] Granted. items: " +
+                      string.Join(", ", items.Select(kv => $"{kv.Key}x{kv.Value}")));
+        }
+    }
+
 }

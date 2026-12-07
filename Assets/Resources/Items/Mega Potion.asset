@@ -17,7 +17,7 @@ MonoBehaviour:
   icon: {fileID: 0}
   itemPrefab: {fileID: 0}
   description: healing overdose.......
-  rarity: 0
+  rarity: 2
   baseCost: 50
   sellValue: 25
   effectType: 1
