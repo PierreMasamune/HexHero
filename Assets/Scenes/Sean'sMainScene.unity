@@ -340557,7 +340557,7 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 8
   hoverHighlight: {fileID: 1059461105}
-  highlightYOffset: -0.02
+  highlightYOffset: -6.58
   selectionHighlight: {fileID: 631933524}
   debugRaycast: 0
   HoveredCell:
