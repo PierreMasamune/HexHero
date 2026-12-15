@@ -320129,7 +320129,7 @@ MonoBehaviour:
       Enabled: 1
       Input:
         InputAction: {fileID: -5630151704836100654, guid: 052faaac586de48259a63d0c4782560b, type: 3}
-        Gain: 1
+        Gain: -3
         CancelDeltaTime: 0
       InputValue: 0
       Driver:
@@ -320140,7 +320140,7 @@ MonoBehaviour:
       Enabled: 1
       Input:
         InputAction: {fileID: -5630151704836100654, guid: 052faaac586de48259a63d0c4782560b, type: 3}
-        Gain: 1
+        Gain: 3
         CancelDeltaTime: 0
       InputValue: 0
       Driver:
@@ -320151,13 +320151,13 @@ MonoBehaviour:
       Enabled: 1
       Input:
         InputAction: {fileID: 6240969308177333660, guid: 052faaac586de48259a63d0c4782560b, type: 3}
-        Gain: 1
+        Gain: -1
         CancelDeltaTime: 0
       InputValue: 0
       Driver:
         AccelTime: 0
         DecelTime: 0
-  PlayerIndex: -1
+  PlayerIndex: 1
   AutoEnableInputs: 1
 --- !u!114 &330585551
 MonoBehaviour:
@@ -320215,7 +320215,7 @@ MonoBehaviour:
   RadialAxis:
     Value: 1
     Center: 1
-    Range: {x: 1, y: 1}
+    Range: {x: 0.1, y: 1.5}
     Wrap: 0
     Recentering:
       Enabled: 0

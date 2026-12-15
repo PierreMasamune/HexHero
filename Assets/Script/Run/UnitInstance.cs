@@ -49,4 +49,4 @@ public class UnitInstance
     {
         currentHP = Mathf.Clamp(hpAfterBattle, 0, maxHP);
     }
-}
+}   
