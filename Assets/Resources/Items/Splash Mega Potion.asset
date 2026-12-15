@@ -17,11 +17,12 @@ MonoBehaviour:
   icon: {fileID: 0}
   itemPrefab: {fileID: 0}
   description: yknow what, fuck ur wounds, they're all gone now
-  rarity: 0
+  rarity: 2
   baseCost: 50
   sellValue: 25
   effectType: 1
   useContext: 1
   effectValue: 99999
   effectValue2: 2
+  requiresTarget: 1
   shopWeight: 100

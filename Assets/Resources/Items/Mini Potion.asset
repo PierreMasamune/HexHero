@@ -20,10 +20,11 @@ MonoBehaviour:
 
 '
   rarity: 0
-  baseCost: 50
-  sellValue: 25
-  effectType: 2
+  baseCost: 10
+  sellValue: 5
+  effectType: 1
   useContext: 0
   effectValue: 5
   effectValue2: 0
+  requiresTarget: 1
   shopWeight: 100
