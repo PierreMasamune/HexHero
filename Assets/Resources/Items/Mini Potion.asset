@@ -20,8 +20,8 @@ MonoBehaviour:
 
 '
   rarity: 0
-  baseCost: 50
-  sellValue: 25
+  baseCost: 10
+  sellValue: 5
   effectType: 1
   useContext: 0
   effectValue: 5

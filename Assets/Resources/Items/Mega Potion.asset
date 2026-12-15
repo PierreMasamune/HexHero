@@ -18,11 +18,11 @@ MonoBehaviour:
   itemPrefab: {fileID: 0}
   description: healing overdose.......
   rarity: 2
-  baseCost: 50
-  sellValue: 25
+  baseCost: 100
+  sellValue: 50
   effectType: 1
   useContext: 0
   effectValue: 99999
   effectValue2: 0
   requiresTarget: 1
-  shopWeight: 100
+  shopWeight: 10

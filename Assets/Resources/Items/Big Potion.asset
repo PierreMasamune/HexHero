@@ -25,4 +25,4 @@ MonoBehaviour:
   effectValue: 15
   effectValue2: 0
   requiresTarget: 1
-  shopWeight: 100
+  shopWeight: 50

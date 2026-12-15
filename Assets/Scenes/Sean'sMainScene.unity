@@ -356039,6 +356039,7 @@ Transform:
   - {fileID: 536887940}
   - {fileID: 1841486297}
   - {fileID: 887895647}
+  - {fileID: 1469982294}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &367673542
@@ -1426572,14 +1426573,14 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1469982292}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 914.42914, y: 0.00003, z: 9323.518}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -162.11932, y: 0.00003, z: 2358.4126}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 562440687}
   - {fileID: 948374244}
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 367653850}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1470089826
 GameObject:
@@ -1724220,7 +1724221,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ad261770d3160049923cf47136fec91, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EconomyManager
-  startingMoney: 100
+  startingMoney: 1000
 --- !u!1 &1787410028
 GameObject:
   m_ObjectHideFlags: 1
@@ -2060140,7 +2060141,6 @@ SceneRoots:
   - {fileID: 1783559603}
   - {fileID: 134511351}
   - {fileID: 367653850}
-  - {fileID: 1469982294}
   - {fileID: 1923805717}
   - {fileID: 1258024600}
   - {fileID: 685383430}

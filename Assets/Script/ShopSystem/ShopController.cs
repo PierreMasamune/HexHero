@@ -45,7 +45,7 @@ public class ShopController : MonoBehaviour
         CurrentTroops.Clear();
         CurrentItems.Clear();
 
-        // Pick random troops
+        // Pick random troops (uniform for now — UnitDefinition has no shopWeight)
         for (int i = 0; i < catalog.troopSlots; i++)
         {
             if (catalog.troopPool.Count > 0)
@@ -55,17 +55,50 @@ public class ShopController : MonoBehaviour
             }
         }
 
-        // Pick random items
         for (int i = 0; i < catalog.itemSlots; i++)
         {
-            if (catalog.itemPool.Count > 0)
-            {
-                var pick = catalog.itemPool[UnityEngine.Random.Range(0, catalog.itemPool.Count)];
+            var pick = PickWeightedItem(catalog.itemPool);
+            if (pick != null)
                 CurrentItems.Add(pick);
-            }
         }
 
         OnShopUpdated?.Invoke();
+    }
+    private ItemDefinition PickWeightedItem(List<ItemDefinition> pool)
+    {
+        if (pool == null || pool.Count == 0) return null;
+
+        // Sum weights (ignore nulls and non-positive weights)
+        int totalWeight = 0;
+        for (int i = 0; i < pool.Count; i++)
+        {
+            var item = pool[i];
+            if (item != null && item.shopWeight > 0)
+                totalWeight += item.shopWeight;
+        }
+
+        if (totalWeight <= 0)
+        {
+            Debug.LogWarning("[Shop] No item in itemPool has shopWeight > 0; cannot pick weighted item.");
+            return null;
+        }
+
+        // Roll in [0, totalWeight)
+        int roll = UnityEngine.Random.Range(0, totalWeight);
+        int cumulative = 0;
+
+        for (int i = 0; i < pool.Count; i++)
+        {
+            var item = pool[i];
+            if (item == null || item.shopWeight <= 0) continue;
+
+            cumulative += item.shopWeight;
+            if (roll < cumulative)
+                return item;
+        }
+
+        // Should be unreachable, but safe fallback
+        return pool[pool.Count - 1];
     }
 
     public void Reroll()

@@ -16,13 +16,13 @@ MonoBehaviour:
   itemId: big_fireball
   icon: {fileID: 0}
   itemPrefab: {fileID: 0}
-  description: mini but aoe
-  rarity: 1
+  description: big aoe big damage
+  rarity: 2
   baseCost: 100
-  sellValue: 25
+  sellValue: 50
   effectType: 0
   useContext: 1
   effectValue: 2
   effectValue2: 10
   requiresTarget: 1
-  shopWeight: 100
+  shopWeight: 10

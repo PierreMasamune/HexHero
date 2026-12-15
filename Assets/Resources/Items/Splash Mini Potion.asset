@@ -18,8 +18,8 @@ MonoBehaviour:
   itemPrefab: {fileID: 0}
   description: mini but aoe
   rarity: 0
-  baseCost: 50
-  sellValue: 25
+  baseCost: 15
+  sellValue: 5
   effectType: 1
   useContext: 1
   effectValue: 5
