@@ -6,7 +6,7 @@ public class EconomyManager : MonoBehaviour
     public static EconomyManager Instance { get; private set; }
 
     [Header("Starting")]
-    [SerializeField] private int startingMoney = 100;
+    [SerializeField] private int startingMoney = 1000;
 
     public int Money { get; private set; }
     public int StartOfBattleMoney { get; private set; }
@@ -28,19 +28,29 @@ public class EconomyManager : MonoBehaviour
     {
         if (RunManager.Instance != null && RunManager.Instance.State != null)
         {
-            // 1. Try to load the money from the save file
-            Money = RunManager.Instance.State.money;
+            var state = RunManager.Instance.State;
 
-            // 2. If it's a brand new game (money is 0 and no nodes visited yet), give the starting money!
-            if (Money == 0 && RunManager.Instance.State.visitedMapNodeIds.Count == 0)
+            // Apply starting money ONLY on a genuinely new run.
+            if (!state.initialized)
             {
                 Money = startingMoney;
-                RunManager.Instance.State.money = Money; // Sync it to the RunState so it saves correctly
+                state.money = Money;
+                state.initialized = true;
+
+                Debug.Log($"[EconomyManager] New run detected -> startingMoney = {startingMoney}");
+            }
+            else
+            {
+                Money = state.money;
+
+                Debug.Log($"[EconomyManager] Loaded run -> money = {Money}");
             }
         }
         else
         {
+            // No RunManager in scene: fall back to starting money (no persistence).
             Money = startingMoney;
+            Debug.Log($"[EconomyManager] No RunManager -> fallback startingMoney = {startingMoney}");
         }
 
         OnMoneyChanged?.Invoke(Money);

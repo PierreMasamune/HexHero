@@ -36,10 +36,10 @@ public class VictoryScreenUI : MonoBehaviour
         // Math preview: What your wallet will look like after upkeep is taken on the map.
         int total = current + enemy + ability - upk;
 
-        if (currentMoneyText != null) currentMoneyText.text = $"${current}";
-        if (enemyGoldText != null) enemyGoldText.text = $"${enemy}";
-        if (abilityGoldText != null) abilityGoldText.text = $"${ability}";
-        if (upkeepText != null) upkeepText.text = $"-${upk}";
-        if (totalMoneyText != null) totalMoneyText.text = $"${total}";
+        if (currentMoneyText != null) currentMoneyText.text = $"Current Money: ${current}";
+        if (enemyGoldText != null) enemyGoldText.text = $"Money gain from enemy: ${enemy}";
+        if (abilityGoldText != null) abilityGoldText.text = $"Money gain from ability: ${ability}";
+        if (upkeepText != null) upkeepText.text = $"Upkeep cost: -${upk}";
+        if (totalMoneyText != null) totalMoneyText.text = $"Your total money now: ${total}";
     }
 }

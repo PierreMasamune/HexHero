@@ -19,9 +19,9 @@ MonoBehaviour:
   description: 
   rarity: 3
   tier: 3
-  maxHP: 400
+  maxHP: 50
   defense: 6
-  attack: 25
+  attack: 5
   movementRange: 2
   attackRange: 4
   critChance: 5

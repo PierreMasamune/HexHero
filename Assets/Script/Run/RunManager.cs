@@ -184,7 +184,7 @@ public class RunManager : MonoBehaviour
     public void ResetRunFromEditor()
     {
         SaveSystem.DeleteSave();
-        State = new RunState();
+        State = new RunState(); // initialized defaults to false -> startingMoney will be applied
         if (Application.isPlaying) SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
 }

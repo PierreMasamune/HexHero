@@ -130,7 +130,7 @@ GameObject:
   - component: {fileID: 85661326}
   - component: {fileID: 85661325}
   m_Layer: 0
-  m_Name: Buff_Node_4
+  m_Name: Fight_node_6
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -148,10 +148,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 54beedc2c9bd3b145a9b8ed6c424bf17, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MapNodeMarker
-  id: Buff4
-  type: 3
+  id: Fight6
+  type: 1
   chapter: 1
-  tier: 2
+  tier: 3
   label: 
   children:
   - {fileID: 924541064}
@@ -181,7 +181,7 @@ GameObject:
   - component: {fileID: 263994447}
   - component: {fileID: 263994446}
   m_Layer: 0
-  m_Name: Shop_node_4
+  m_Name: Shop_node_7
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -199,8 +199,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 54beedc2c9bd3b145a9b8ed6c424bf17, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MapNodeMarker
-  id: Shop4
-  type: 2
+  id: Fight7
+  type: 1
   chapter: 1
   tier: 2
   label: 
@@ -232,7 +232,7 @@ GameObject:
   - component: {fileID: 472501959}
   - component: {fileID: 472501958}
   m_Layer: 0
-  m_Name: Shop_Node_2
+  m_Name: Shop_Node_3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -250,7 +250,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 54beedc2c9bd3b145a9b8ed6c424bf17, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MapNodeMarker
-  id: Shop2
+  id: Shop3
   type: 2
   chapter: 1
   tier: 2
@@ -387,7 +387,7 @@ GameObject:
   - component: {fileID: 709704931}
   - component: {fileID: 709704930}
   m_Layer: 0
-  m_Name: Node_Fight_3
+  m_Name: Fight_Node_4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -405,10 +405,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 54beedc2c9bd3b145a9b8ed6c424bf17, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MapNodeMarker
-  id: Fight3
+  id: Fight4
   type: 1
   chapter: 1
-  tier: 2
+  tier: 1
   label: 
   children:
   - {fileID: 2093330726}
@@ -438,7 +438,7 @@ GameObject:
   - component: {fileID: 826385197}
   - component: {fileID: 826385196}
   m_Layer: 0
-  m_Name: Node_Buff_1
+  m_Name: Shop_Node_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -456,8 +456,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 54beedc2c9bd3b145a9b8ed6c424bf17, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MapNodeMarker
-  id: Buff1
-  type: 3
+  id: Shop1
+  type: 2
   chapter: 1
   tier: 1
   label: 
@@ -515,7 +515,6 @@ MonoBehaviour:
   children:
   - {fileID: 1917693532}
   - {fileID: 1605755052}
-  - {fileID: 1260490783}
 --- !u!4 &829812454
 Transform:
   m_ObjectHideFlags: 0
@@ -581,56 +580,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1260490782
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1260490784}
-  - component: {fileID: 1260490783}
-  m_Layer: 0
-  m_Name: Fight_Node_1B
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &1260490783
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1260490782}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 54beedc2c9bd3b145a9b8ed6c424bf17, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MapNodeMarker
-  id: Fight1B
-  type: 1
-  chapter: 1
-  tier: 1
-  label: 
-  children: []
---- !u!4 &1260490784
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1260490782}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.34, y: -0.27, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1605755051
 GameObject:
   m_ObjectHideFlags: 0
@@ -642,7 +591,7 @@ GameObject:
   - component: {fileID: 1605755053}
   - component: {fileID: 1605755052}
   m_Layer: 0
-  m_Name: Buff_Node_2
+  m_Name: Fight_Node_3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -660,13 +609,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 54beedc2c9bd3b145a9b8ed6c424bf17, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MapNodeMarker
-  id: Buff2
-  type: 3
+  id: fight3
+  type: 1
   chapter: 1
-  tier: 1
+  tier: 2
   label: 
   children:
-  - {fileID: 709704930}
   - {fileID: 1692777098}
 --- !u!4 &1605755053
 Transform:
@@ -831,7 +779,7 @@ GameObject:
   - component: {fileID: 1692777099}
   - component: {fileID: 1692777098}
   m_Layer: 0
-  m_Name: Fight_Node_4
+  m_Name: Shop_Node_4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -849,8 +797,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 54beedc2c9bd3b145a9b8ed6c424bf17, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MapNodeMarker
-  id: Fight4
-  type: 1
+  id: Shop4
+  type: 2
   chapter: 1
   tier: 2
   label: 
@@ -883,7 +831,7 @@ GameObject:
   - component: {fileID: 1747055171}
   - component: {fileID: 1747055170}
   m_Layer: 0
-  m_Name: Fight_Node_5
+  m_Name: Fight_Node_8
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -901,7 +849,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 54beedc2c9bd3b145a9b8ed6c424bf17, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MapNodeMarker
-  id: Fight5
+  id: FIght8
   type: 1
   chapter: 1
   tier: 2
@@ -1061,7 +1009,7 @@ GameObject:
   - component: {fileID: 1917693533}
   - component: {fileID: 1917693532}
   m_Layer: 0
-  m_Name: Shop_Node_1
+  m_Name: Shop_Node_2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1079,7 +1027,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 54beedc2c9bd3b145a9b8ed6c424bf17, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MapNodeMarker
-  id: Shop1
+  id: Shop2
   type: 2
   chapter: 1
   tier: 1
@@ -1113,7 +1061,7 @@ GameObject:
   - component: {fileID: 1977290790}
   - component: {fileID: 1977290789}
   m_Layer: 0
-  m_Name: Fight_Node_6
+  m_Name: Fight_Node_5
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1131,7 +1079,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 54beedc2c9bd3b145a9b8ed6c424bf17, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MapNodeMarker
-  id: Fight6
+  id: Fight5
   type: 1
   chapter: 1
   tier: 2
@@ -1164,7 +1112,7 @@ GameObject:
   - component: {fileID: 2093330727}
   - component: {fileID: 2093330726}
   m_Layer: 0
-  m_Name: Node_Buff_3
+  m_Name: Fight_Node_5
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1182,8 +1130,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 54beedc2c9bd3b145a9b8ed6c424bf17, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MapNodeMarker
-  id: Buff3
-  type: 3
+  id: Shop5
+  type: 2
   chapter: 1
   tier: 2
   label: 
@@ -1213,7 +1161,6 @@ SceneRoots:
   - {fileID: 1865041181}
   - {fileID: 549780121}
   - {fileID: 829812454}
-  - {fileID: 1260490784}
   - {fileID: 85661326}
   - {fileID: 1977290790}
   - {fileID: 263994447}

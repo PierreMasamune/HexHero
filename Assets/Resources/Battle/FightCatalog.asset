@@ -14,6 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FightCatalog
   tier1Fights:
   - {fileID: 11400000, guid: f3bb951315a656646b526d7b81d897b8, type: 2}
-  tier2Fights: []
+  - {fileID: 11400000, guid: a347bd3d14cf30f49bb7dcb705ae73db, type: 2}
+  tier2Fights:
+  - {fileID: 11400000, guid: 2b3e923e293154f498143bd3be8687cd, type: 2}
+  - {fileID: 11400000, guid: a347bd3d14cf30f49bb7dcb705ae73db, type: 2}
   tier3Fights:
   - {fileID: 11400000, guid: 6555dc32779151a47a7fad0308ce8b06, type: 2}

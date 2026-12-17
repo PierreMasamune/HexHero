@@ -143,11 +143,11 @@ MonoBehaviour:
   availableColor: {r: 0.9, g: 0.9, b: 0.9, a: 1}
   visitedColor: {r: 0.4, g: 0.9, b: 0.4, a: 1}
   currentColor: {r: 1, g: 0.85, b: 0.15, a: 1}
-  fightIcon: {fileID: 0}
-  shopIcon: {fileID: 0}
+  fightIcon: {fileID: -1078863855, guid: e437c31a6011ec34eae84d8cb2cdc501, type: 3}
+  shopIcon: {fileID: 2045893300, guid: dfd582ff53b6c6c48960ade16af9ff01, type: 3}
   buffIcon: {fileID: 0}
-  bossIcon: {fileID: 0}
-  startIcon: {fileID: 0}
+  bossIcon: {fileID: -719423566, guid: e048313394ed5e24baa61e22e16b05d6, type: 3}
+  startIcon: {fileID: -645240281, guid: 5a8a8b222328fa640b833dc5e1bf4587, type: 3}
 --- !u!1 &6342761456878607202
 GameObject:
   m_ObjectHideFlags: 0

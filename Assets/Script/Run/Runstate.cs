@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -13,7 +13,7 @@ public class RunState
     public int turnNumber = 1;
 
     [Header("Money")]
-    public int money = 100;
+    public int money = 69;
 
     [Header("Units")]
     public List<UnitInstance> units = new();
@@ -33,6 +33,7 @@ public class RunState
     [Header("Flags")]
     public bool isRunOver = false;
     public bool isVictory = false;
+    public bool initialized = false;   // ← NEW: marks starting money as applied
 
     public RunState Clone()
     {

@@ -19,5 +19,5 @@ MonoBehaviour:
   movementCost: 1
   damageReductionPercent: 0
   entryDamage: 0
-  color: {r: 0.24943723, g: 0.89433956, b: 0.16030605, a: 0.35}
+  color: {r: 0.72, g: 0.68, b: 0.42, a: 0.35}
   material: {fileID: 0}
