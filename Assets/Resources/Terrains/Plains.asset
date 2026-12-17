@@ -21,3 +21,9 @@ MonoBehaviour:
   entryDamage: 0
   color: {r: 0.72, g: 0.68, b: 0.42, a: 0.35}
   material: {fileID: 0}
+  sheet: {fileID: 2800000, guid: a0d5c50dca7823349bb5e669901069f4, type: 3}
+  sheetSizeInHexes: 8
+  sheetOffset: {x: 0, y: 0}
+  sheetTint: {r: 1, g: 1, b: 1, a: 1}
+  randomPick: 1
+  randomSeed: 0
