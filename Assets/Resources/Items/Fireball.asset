@@ -12,12 +12,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cbda216cbfe47b44dbd2971daf9fc6ac, type: 3}
   m_Name: Fireball
   m_EditorClassIdentifier: Assembly-CSharp::ItemDefinition
-  itemName: fireball
+  itemName: Fireball
   itemId: fireball
   icon: {fileID: 0}
   itemPrefab: {fileID: 0}
-  description: mini but aoe
-  rarity: 0
+  description: low aoe, low damage
+  rarity: 1
   baseCost: 50
   sellValue: 25
   effectType: 0
@@ -25,4 +25,4 @@ MonoBehaviour:
   effectValue: 1
   effectValue2: 5
   requiresTarget: 1
-  shopWeight: 100
+  shopWeight: 50

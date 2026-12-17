@@ -16,13 +16,13 @@ MonoBehaviour:
   itemId: free_win
   icon: {fileID: 0}
   itemPrefab: {fileID: 0}
-  description: mini but aoe
+  description: single target obliteration
   rarity: 3
   baseCost: 1
   sellValue: 1
   effectType: 0
   useContext: 1
   effectValue: 0
-  effectValue2: 100
+  effectValue2: 100000
   requiresTarget: 1
-  shopWeight: 100
+  shopWeight: 1

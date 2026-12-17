@@ -21,5 +21,8 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 8af78ad97d47dd741b8dedca8c1080e9, type: 2}
   - {fileID: 11400000, guid: 868f57c32704c1c47a186039a6699795, type: 2}
   - {fileID: 11400000, guid: 06c6593d8db93c94a9b84f35f41b4770, type: 2}
+  - {fileID: 11400000, guid: 4e869433edf144643bb94d17e4886635, type: 2}
+  - {fileID: 11400000, guid: 430b62d573ecfcc47b295b00c8ee557a, type: 2}
+  - {fileID: 11400000, guid: 0772dd040d292a44eb96e63a5417110d, type: 2}
   troopSlots: 3
-  itemSlots: 3
+  itemSlots: 5
